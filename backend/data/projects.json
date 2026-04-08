@@ -1,0 +1,32 @@
+{
+  "projects": [
+    {
+      "name": "NEXUS",
+      "description": "Multi-agent AI orchestration SaaS platform.",
+      "stack": ["NestJS", "Next.js", "PostgreSQL", "Redis", "Docker"],
+      "phase": "Final",
+      "repo": "private"
+    },
+    {
+      "name": "GAIA",
+      "description": "Multilingual Semitic NLP platform (Arabic, Hebrew, Aramaic).",
+      "stack": ["Python", "FastAPI", "PyTorch", "PostgreSQL"],
+      "phase": "Final",
+      "repo": "private"
+    },
+    {
+      "name": "MOGA",
+      "description": "Mobile game automation framework with computer vision.",
+      "stack": ["Python", "OpenCV", "ADB", "FastAPI"],
+      "phase": "Final",
+      "repo": "private"
+    },
+    {
+      "name": "Whiteout-Bot",
+      "description": "Discord bot for Whiteout Survival guild management.",
+      "stack": ["Python", "discord.py", "SQLite"],
+      "phase": "Final",
+      "repo": "private"
+    }
+  ]
+}
